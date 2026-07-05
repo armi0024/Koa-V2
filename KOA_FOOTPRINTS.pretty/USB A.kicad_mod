@@ -1,0 +1,230 @@
+(footprint "USB A"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "J40"
+		(at 7.45 -4.15 180)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "ee8552d6-0f11-4253-8c7f-96144f7d933f")
+		(effects
+			(font
+				(size 0.508 0.508)
+				(thickness 0.1016)
+			)
+		)
+	)
+	(property "Value" "USB A"
+		(at 0 3.3 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "8d2a567b-4e74-4606-83dd-86174005f282")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bfa0b30f-f5de-459d-94c7-06682b40b8c6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Jing Extension of the Electronic Co. 912-121A2023S10101"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "068919a2-69aa-4fa1-ba4c-20d220bb08e7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURER PRODUCT NUMBER" "912-121A2023S10101"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6b3f8c02-4df1-42df-b75f-dbd262a2060a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Comments" "CONN RCPT USB 2.0 Type-A 4POS SMD"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0440e30a-67d1-43e3-984c-26f2d2424297")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC" "C42419"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "015d3577-fa80-4de7-8b61-0074715779f1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "FT Rotation Offset" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3fbc4c7d-d631-4c48-bb7e-f1bea049e9c3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "FT Position Offset" "0, 2"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "66f77d3f-7b23-49b1-9088-76d38b8386d2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetname "/SECONDARY_BOARD_3/")
+	(sheetfile "Schematic.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -6.55 -8.4)
+		(end 6.55 -8.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "9f018b2f-96fc-4873-8170-24de0569a29f")
+	)
+	(fp_line
+		(start -6.55 -1.45)
+		(end -6.55 -8.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "926db3bc-b8bb-48b3-9217-8706410976f5")
+	)
+	(fp_line
+		(start 6.55 -8.4)
+		(end 6.55 -1.45)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "e9b3f0bf-e9b5-490a-bfbf-fe37a1155091")
+	)
+	(fp_line
+		(start -6.55 2.3)
+		(end -6.55 1.35)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "b3b9af88-1160-463c-9f78-8bf388fd83ab")
+	)
+	(fp_line
+		(start 6.55 1.35)
+		(end 6.55 2.3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "b794cbeb-c7ad-4383-a63c-0d4e7a787da7")
+	)
+	(fp_line
+		(start 6.55 2.3)
+		(end -6.55 2.3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "9a8aa2dd-45c2-4d92-bdb7-d31dc8b65aa9")
+	)
+	(pad "1" smd roundrect
+		(at -3.5 -7.54)
+		(size 1 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "549bf34d-7d55-4fa8-9c8e-f70831e4828f")
+	)
+	(pad "2" smd roundrect
+		(at -1 -7.54)
+		(size 1 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "a24e8720-4c0b-4214-822d-c2e5ee20beb5")
+	)
+	(pad "3" smd roundrect
+		(at 1 -7.54)
+		(size 1 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "e1dfc4ec-1bc7-425a-9485-a715a138d3ba")
+	)
+	(pad "4" smd roundrect
+		(at 3.5 -7.54)
+		(size 1 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "aa9384c8-28da-4141-a6ad-07b4a5eeee66")
+	)
+	(pad "5" thru_hole oval
+		(at -6.4 0)
+		(size 1 2)
+		(drill oval 0.6 1.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "002a1a10-c2cd-45bf-9fc2-5c10bbf42162")
+	)
+	(pad "5" thru_hole oval
+		(at 6.4 0)
+		(size 1 2)
+		(drill oval 0.6 1.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ec568785-5b4f-4a47-b23a-2322de137708")
+	)
+	(embedded_fonts no)
+)

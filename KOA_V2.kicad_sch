@@ -1,0 +1,503 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "2e5daae7-0c7e-490c-9b93-782f91a16685")
+	(paper "A4")
+	(title_block
+		(date "2026-04-22")
+	)
+	(lib_symbols)
+	(junction
+		(at 98.425 86.995)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5d748747-103d-43f4-9370-adec03304880")
+	)
+	(junction
+		(at 98.425 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6b11349f-3daa-4cb1-9658-73abf2ba6a70")
+	)
+	(wire
+		(pts
+			(xy 98.425 67.31) (xy 102.87 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1391c2a3-539b-4f4f-9a46-ea0c6e3ec3cb")
+	)
+	(wire
+		(pts
+			(xy 92.71 102.87) (xy 102.87 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37eca350-d24f-45d1-a0bb-b6bb880fca45")
+	)
+	(wire
+		(pts
+			(xy 98.425 67.31) (xy 98.425 86.995)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6df71379-b609-46e7-b600-995b28fb8a9e")
+	)
+	(wire
+		(pts
+			(xy 92.71 67.31) (xy 98.425 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77a64848-7c90-4c94-b6aa-073bfc7927b8")
+	)
+	(wire
+		(pts
+			(xy 92.71 86.995) (xy 98.425 86.995)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "976f1de2-77ee-4b43-8a80-52d279935a63")
+	)
+	(wire
+		(pts
+			(xy 98.425 86.995) (xy 102.87 86.995)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cba478ef-bfa6-45f5-98db-427d7103de4c")
+	)
+	(wire
+		(pts
+			(xy 134.62 72.39) (xy 134.62 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e28f7f7b-b0f0-4676-bc6d-990293e15177")
+	)
+	(wire
+		(pts
+			(xy 83.82 72.39) (xy 83.82 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2f53c76-3144-42db-a219-b812e1872d7a")
+	)
+	(wire
+		(pts
+			(xy 92.71 45.72) (xy 102.87 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fef1a7ff-a572-449d-bf31-8ec59a3996b3")
+	)
+	(sheet
+		(at 29.21 25.4)
+		(size 63.5 46.99)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0e3a5537-ae6c-4e67-9851-e51f08523454")
+		(property "Sheetname" "PRIMARY_BOARD"
+			(at 29.21 24.6884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Schematic.kicad_sch"
+			(at 29.21 72.9746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "BRD-DET" bidirectional
+			(at 92.71 36.83 0)
+			(uuid "b7572c85-b214-4c36-b6a2-cbf6e1919a7a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART_RX" input
+			(at 92.71 45.72 0)
+			(uuid "947349f6-5915-4384-ace2-7a38827c5511")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART_TX" output
+			(at 83.82 72.39 270)
+			(uuid "72a37136-7362-4c7e-938b-3179c32f6ab5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VCC" bidirectional
+			(at 92.71 67.31 0)
+			(uuid "c2996211-61e2-4a23-bfb7-5a477cf63abd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "3V3" output
+			(at 92.71 53.975 0)
+			(uuid "811b899a-1c5d-4a5c-86bc-b43155a0f9f9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "KOA_V2"
+				(path "/2e5daae7-0c7e-490c-9b93-782f91a16685"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 102.87 82.55)
+		(size 63.5 46.99)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2b3b5c63-e776-4cb6-8138-24ec2a39130a")
+		(property "Sheetname" "SECONDARY_BOARD_2"
+			(at 102.87 81.8384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Schematic.kicad_sch"
+			(at 102.87 130.1246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "UART_RX" input
+			(at 102.87 102.87 180)
+			(uuid "9c5cffcc-6a5c-4dfc-83de-e8e60e65634d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BRD-DET" bidirectional
+			(at 102.87 109.855 180)
+			(uuid "da8ac82b-b157-4323-8e31-fd3cf56357bc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "UART_TX" output
+			(at 134.62 82.55 90)
+			(uuid "82e957a8-716a-4d09-978a-3ffab81c55f1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VCC" bidirectional
+			(at 102.87 86.995 180)
+			(uuid "c98191f0-5003-4f2c-b75a-93d65e7279a3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "3V3" output
+			(at 102.87 120.015 180)
+			(uuid "ba433ebf-80e6-41d9-a9cb-138a2e61e0a4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "KOA_V2"
+				(path "/2e5daae7-0c7e-490c-9b93-782f91a16685"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 102.87 25.4)
+		(size 63.5 46.99)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "44a8cde3-d971-437a-9ca8-156f52a0606a")
+		(property "Sheetname" "SECONDARY_BOARD_3"
+			(at 102.87 24.6884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Schematic.kicad_sch"
+			(at 102.87 72.9746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "BRD-DET" bidirectional
+			(at 102.87 36.83 180)
+			(uuid "9bc50e68-c5af-4ab0-a2b7-c194bb8243e9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "UART_RX" input
+			(at 134.62 72.39 270)
+			(uuid "e1434c06-51d5-4e19-8660-df8d0e1231b8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "UART_TX" output
+			(at 102.87 45.72 180)
+			(uuid "9a7b1250-74e3-42f8-966f-65591f734727")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VCC" bidirectional
+			(at 102.87 67.31 180)
+			(uuid "5e93fb9e-36d6-4666-a95a-c4d437c7d0ed")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "3V3" output
+			(at 102.87 53.975 180)
+			(uuid "77d39f08-beaa-47df-944a-5cd9a2b81910")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "KOA_V2"
+				(path "/2e5daae7-0c7e-490c-9b93-782f91a16685"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 29.21 82.55)
+		(size 63.5 46.99)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "58953beb-5946-4783-955f-e5b7e0ccbe54")
+		(property "Sheetname" "SECONDARY_BOARD_1"
+			(at 29.21 81.8384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Schematic.kicad_sch"
+			(at 29.21 130.1246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "BRD-DET" bidirectional
+			(at 92.71 109.855 0)
+			(uuid "e59e136b-4bd0-489f-8069-7b1004a940d4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART_RX" input
+			(at 83.82 82.55 90)
+			(uuid "e84c21c8-9678-48f7-b820-1e34b81114e4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART_TX" output
+			(at 92.71 102.87 0)
+			(uuid "66918d3e-865b-433c-a5f5-a81a165f7d79")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VCC" bidirectional
+			(at 92.71 86.995 0)
+			(uuid "b740fbd9-4e62-42ef-ae10-c17e5fc3727e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "3V3" output
+			(at 92.71 120.015 0)
+			(uuid "2b33a160-37ed-481a-ae4e-f8c831352c2f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "KOA_V2"
+				(path "/2e5daae7-0c7e-490c-9b93-782f91a16685"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
